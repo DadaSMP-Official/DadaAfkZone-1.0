@@ -1,0 +1,23 @@
+name: DadaAfkZone
+version: 1.0.0
+main: it.dadasmp.afkzone.DadaAfkZone
+api-version: "1.20"
+author: DadaSMP
+depend: [Vault]
+commands:
+  afk:
+    description: Entra o esci dalla zona AFK DadaSMP.
+    usage: /afk [leave]
+    aliases: [ak]
+    permission: dadaafkzone.use
+  afkzone:
+    description: Gestisce la zona AFK DadaSMP.
+    usage: /afkzone <set|info|reload|send>
+    permission: dadaafkzone.admin
+permissions:
+  dadaafkzone.use:
+    default: true
+  dadaafkzone.admin:
+    default: op
+  dadaafkzone.bypass:
+    default: op
